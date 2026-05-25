@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Landing Page</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    .column {
+      flex: 1;
+      padding: 20px;
+      min-width: 300px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #007bff;
+      color: white;
+      padding: 10px 20px;
+      margin-top: 10px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    #price{
+      color: green;
+    }
+    img::after{
+      background-color:rgb(47, 46, 48) ;
+    }
+    footer {
+      text-align: center;
+      background: #8e8c91;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Awesome Product</h1>
+    <p>Experience innovation like never before.</p>
+  </header>
+
+  <div class="container">
+    <div class="column">
+      <img src="c:\Users\Mubina\Documents\galaxy.jpg" alt="Samsung Galaxy" height="100" width="200" />
+      <h4>Samsung Galaxy S25 Ultra 5G</h4>
+      <p id="price"> ₹1,25,000 <del>₹1,50,000<del></p>
+      <p>15-day returns</p>
+      <p>4.9 ⭐⭐⭐⭐⭐ (69.8k)</p>
+    </div>
+    <div class="column"><br><br>
+      <h2>Product Features</h2>
+      <ul>
+        <li>High quality</li>
+        <li>Modern design</li>
+        <li>Affordable price</li>
+        <li>Available in multiple colors</li>
+      </ul>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+  <div class="container"><br><br>
+    <div class="column">
+      <img src="c:\users\Mubina\Documents\redmi.jpg" alt="Product Image" height="100" width="200"/>
+      <h4>Redmi NOte 14 5G</h4>
+      <p id="price"> ₹16,999 <del>₹19,999<del></p>
+      <p>15-day returns</p>
+      <p> 4.5 ⭐⭐⭐⭐⭐ (50k)</p>
+    </div>
+    <div class="column">
+      <h2>Product Features</h2>
+      <ul>
+        <li>High quality</li>
+        <li>Modern design</li>
+        <li>Affordable price</li>
+        <li>Available in multiple colors</li>
+      </ul>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+  <div class="container"><br><br>
+    <div class="column">
+      <img src="c:\users\Mubina\Documents\realme.jpg" alt="Product Image" height="100" width="200"/>
+      <h4>Realme Narzo 80x 5G</h4>
+      <p id="price"> ₹13,227 <del>₹16,999<del></p>
+      <p>Free delivery</p>
+      <p> 4.5 ⭐⭐⭐⭐⭐ (60k)</p>
+    </div>
+    <div class="column">
+      <h2>Product Features</h2>
+      <ul>
+        <li>High quality</li>
+        <li>Modern design</li>
+        <li>Affordable price</li>
+        <li>Available in multiple colors</li>
+      </ul>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+  <div class="container"><br><br>
+    <div class="column">
+      <img src="c:\users\Mubina\Documents\vivo y19.jpg" alt="Product Image" height="100" width="200"/>
+      <h4>Vivo Y19 5G</h4>
+      <p id="price"> ₹10,499 <del>₹13,999<del></p>
+      <p>Free delivery</p>
+      <p> 4.8 ⭐⭐⭐⭐⭐ (39.6k)</p>
+    </div>
+    <div class="column">
+      <h2>Product Features</h2>
+      <ul>
+        <li>High quality</li>
+        <li>Modern design</li>
+        <li>Affordable price</li>
+        <li>Available in multiple colors</li>
+      </ul>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+  <div class="container"><br><br>
+    <div class="column">
+      <img src="c:\users\Mubina\Documents\oppo.jpg" alt="Product Image" height="100" width="200"/>
+      <h4>Oppo Reno 13 Pro 5G</h4>
+      <p id="price"> ₹49,000 <del>₹55,999<del></p>
+      <p>15-day returns</p>
+      <p> 4.5 ⭐⭐⭐⭐⭐ (55.8k)</p>
+    </div>
+    <div class="column">
+      <h2>Product Features</h2>
+      <ul>
+        <li>High quality</li>
+        <li>Modern design</li>
+        <li>Affordable price</li>
+        <li>Available in multiple colors</li>
+      </ul>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+  <div class="container"><br><br>
+    <div class="column">
+      <img src="c:\users\Mubina\Documents\vivo.jpg" alt="Product Image" height="100" width="200"/>
+      <h4>Vivo T4x 5G</h4>
+      <p id="price"> ₹15,635 <del>₹20,000<del></p>
+      <p>Free delivery</p>
+      <p> 4.7 ⭐⭐⭐⭐⭐ (39.7k)</p>
+    </div>
+    <div class="column">
+      <h2>Product Features</h2>
+      <ul>
+        <li>High quality</li>
+        <li>Modern design</li>
+        <li>Affordable price</li>
+        <li>Available in multiple colors</li>
+      </ul>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+  <div class="container"><br><br>
+    <div class="column">
+      <img src="c:\users\Mubina\Documents\one.jpg" alt="Product Image" height="100" width="200"/>
+      <h4>OnePlus Nord CE4 5G</h4>
+      <p id="price"> ₹23,999 <del>₹25,000<del></p>
+      <p>15-day returns</p>
+      <p> 4.8 ⭐⭐⭐⭐⭐ (52.9k)</p>
+    </div>
+    <div class="column">
+      <h2>Product Features</h2>
+      <ul>
+        <li>High quality</li>
+        <li>Modern design</li>
+        <li>Affordable price</li>
+        <li>Available in multiple colors</li>
+      </ul>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+  <div class="container"><br><br>
+    <div class="column">
+      <img src="c:\users\Mubina\Documents\infinix.jpg" alt="Product Image" height="100" width="200"/>
+      <h4>Infinix Note 50s 5g+</h4>
+      <p id="price"> ₹15,999 <del>₹21,999<del></p>
+      <p>Free delivery</p>
+      <p> 4.6 ⭐⭐⭐⭐⭐ (44.5k)</p>
+    </div>
+    <div class="column">
+      <h2>Product Features</h2>
+      <ul>
+        <li>High quality</li>
+        <li>Modern design</li>
+        <li>Affordable price</li>
+        <li>Available in multiple colors</li>
+      </ul>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+  <div class="container"><br><br>
+    <div class="column">
+      <img src="c:\users\Mubina\Documents\reno.jpg" alt="Product Image" height="100" width="200"/>
+      <h4>Oppo Reno 13 Pro 5G</h4>
+      <p id="price"> ₹47,499 <del>₹49,999<del></p>
+      <p>15-day returns</p>
+      <p> 4.7 ⭐⭐⭐⭐⭐ (34.5k)</p>
+    </div>
+    <div class="column">
+      <h2>Product Features</h2>
+      <ul>
+        <li>High quality</li>
+        <li>Modern design</li>
+        <li>Affordable price</li>
+        <li>Available in multiple colors</li>
+      </ul>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Your Brand. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
